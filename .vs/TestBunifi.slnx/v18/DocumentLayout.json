@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projet\\TestBunifi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1676D8C3-A55F-4CF6-9AA9-8B3D2A770DE2}|TestBunifi\\TestBunifi.csproj|d:\\projet\\testbunifi\\testbunifi\\bll\\classebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1676D8C3-A55F-4CF6-9AA9-8B3D2A770DE2}|TestBunifi\\TestBunifi.csproj|solutionrelative:testbunifi\\bll\\classebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1676D8C3-A55F-4CF6-9AA9-8B3D2A770DE2}|TestBunifi\\TestBunifi.csproj|d:\\projet\\testbunifi\\testbunifi\\bll\\qrcodehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1676D8C3-A55F-4CF6-9AA9-8B3D2A770DE2}|TestBunifi\\TestBunifi.csproj|solutionrelative:testbunifi\\bll\\qrcodehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1676D8C3-A55F-4CF6-9AA9-8B3D2A770DE2}|TestBunifi\\TestBunifi.csproj|d:\\projet\\testbunifi\\testbunifi\\model\\cartescolaireview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1676D8C3-A55F-4CF6-9AA9-8B3D2A770DE2}|TestBunifi\\TestBunifi.csproj|solutionrelative:testbunifi\\model\\cartescolaireview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1676D8C3-A55F-4CF6-9AA9-8B3D2A770DE2}|TestBunifi\\TestBunifi.csproj|d:\\projet\\testbunifi\\testbunifi\\model\\classeview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1676D8C3-A55F-4CF6-9AA9-8B3D2A770DE2}|TestBunifi\\TestBunifi.csproj|solutionrelative:testbunifi\\model\\classeview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1676D8C3-A55F-4CF6-9AA9-8B3D2A770DE2}|TestBunifi\\TestBunifi.csproj|d:\\projet\\testbunifi\\testbunifi\\model\\classe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1676D8C3-A55F-4CF6-9AA9-8B3D2A770DE2}|TestBunifi\\TestBunifi.csproj|solutionrelative:testbunifi\\model\\classe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QRCodeHelper.cs",
+              "DocumentMoniker": "D:\\Projet\\TestBunifi\\TestBunifi\\BLL\\QRCodeHelper.cs",
+              "RelativeDocumentMoniker": "TestBunifi\\BLL\\QRCodeHelper.cs",
+              "ToolTip": "D:\\Projet\\TestBunifi\\TestBunifi\\BLL\\QRCodeHelper.cs",
+              "RelativeToolTip": "TestBunifi\\BLL\\QRCodeHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T12:04:16.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClasseBLL.cs",
+              "DocumentMoniker": "D:\\Projet\\TestBunifi\\TestBunifi\\BLL\\ClasseBLL.cs",
+              "RelativeDocumentMoniker": "TestBunifi\\BLL\\ClasseBLL.cs",
+              "ToolTip": "D:\\Projet\\TestBunifi\\TestBunifi\\BLL\\ClasseBLL.cs",
+              "RelativeToolTip": "TestBunifi\\BLL\\ClasseBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T12:02:06.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarteScolaireView.cs",
+              "DocumentMoniker": "D:\\Projet\\TestBunifi\\TestBunifi\\Model\\CarteScolaireView.cs",
+              "RelativeDocumentMoniker": "TestBunifi\\Model\\CarteScolaireView.cs",
+              "ToolTip": "D:\\Projet\\TestBunifi\\TestBunifi\\Model\\CarteScolaireView.cs",
+              "RelativeToolTip": "TestBunifi\\Model\\CarteScolaireView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T12:02:02.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClasseView.cs",
+              "DocumentMoniker": "D:\\Projet\\TestBunifi\\TestBunifi\\Model\\ClasseView.cs",
+              "RelativeDocumentMoniker": "TestBunifi\\Model\\ClasseView.cs",
+              "ToolTip": "D:\\Projet\\TestBunifi\\TestBunifi\\Model\\ClasseView.cs",
+              "RelativeToolTip": "TestBunifi\\Model\\ClasseView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T12:01:59.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Classe.cs",
+              "DocumentMoniker": "D:\\Projet\\TestBunifi\\TestBunifi\\Model\\Classe.cs",
+              "RelativeDocumentMoniker": "TestBunifi\\Model\\Classe.cs",
+              "ToolTip": "D:\\Projet\\TestBunifi\\TestBunifi\\Model\\Classe.cs",
+              "RelativeToolTip": "TestBunifi\\Model\\Classe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T12:01:56.595Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
